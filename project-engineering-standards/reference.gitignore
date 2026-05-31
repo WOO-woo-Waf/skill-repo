@@ -1,0 +1,87 @@
+# Reference .gitignore for project-engineering-standards
+#
+# Copy or merge these groups into a project root .gitignore. Keep project-specific
+# exceptions explicit and documented.
+
+# Python/build/test
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.secrets/
+secrets.json
+credentials.json
+api_keys.json
+*.pem
+*.key
+*.p12
+
+# Runtime and generated outputs
+artifacts/
+logs/
+tmp/
+temp/
+runtime/*
+!runtime/README.md
+!runtime/site_configs/
+!runtime/site_configs/**
+
+# External clones and reference projects
+# Put cloned third-party repositories here; do not commit their working trees.
+.repo/
+reference/*
+references/*
+compare_projects/*
+!reference/README.md
+!references/README.md
+!compare_projects/README.md
+!reference/*.md
+!references/*.md
+!compare_projects/*.md
+!reference/*.patch
+!references/*.patch
+!compare_projects/*.patch
+
+# Browser automation
+chrome_cdp_profile*/
+login_profiles/
+user-data-dir/
+.playwright/
+.puppeteer/
+
+# Local data and large files
+data/
+downloads/
+cache/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

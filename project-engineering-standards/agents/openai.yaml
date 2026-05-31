@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Engineering Standards"
+  short_description: "Repo-grounded git, env, docs, runtime, and LLM standards."
+  default_prompt: "Use $project-engineering-standards to set up clean git, env, docs, runtime, and model-call standards for this project."
